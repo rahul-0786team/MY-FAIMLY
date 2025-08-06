@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interactive Family Tree</title>
+  <style>
+    body {
+      margin: 0;
+      background: #0a0a0a;
+      font-family: 'Segoe UI', sans-serif;
+      color: white;
+      overflow: auto;
+    }
+
+    .tree {
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .node {
+      background: #1a1a1a;
+      border: 3px solid #00ffe7;
+      box-shadow: 0 0 20px rgba(0,255,255,0.4);
+      border-radius: 12px;
+      padding: 10px;
+      width: 200px;
+      text-align: center;
+      margin: 20px auto;
+      position: relative;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .node:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px rgba(0,255,255,0.7);
+    }
+
+    .node img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 2px solid #00ffe7;
+      box-shadow: 0 0 10px rgba(0,255,255,0.5);
+    }
+
+    .node h3 {
+      margin: 10px 0 5px;
+      font-size: 1.1rem;
+      color: #00ffe7;
+    }
+
+    .node p {
+      font-size: 0.85rem;
+      color: #ccc;
+    }
+
+    .connector {
+      width: 2px;
+      background: #00ffe7;
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .children {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 40px;
+    }
+
+    .branch {
+      position: relative;
+    }
+
+    .branch::before {
+      content: '';
+      position: absolute;
+      top: -40px;
+      left: 50%;
+      width: 2px;
+      height: 40px;
+      background: #00ffe7;
+      transform: translateX(-50%);
+    }
+
+    @media (max-width: 600px) {
+      .node {
+        width: 160px;
+      }
+
+      .node img {
+        height: 120px;
+      }
+
+      .children {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="tree">
+
+    <!-- Generation 1 -->
+    <div class="node">
+      <img src="https://via.placeholder.com/200x160?text=Clem+C+White" alt="Clem C White">
+      <h3>Clem C White</h3>
+      <p>1862–</p>
+    </div>
+
+    <!-- Generation 2 -->
+    <div class="children">
+      <div class="branch">
+        <div class="node">
+          <img src="https://via.placeholder.com/200x160?text=George+C+White" alt="George Cleveland White">
+          <h3>George C. White</h3>
+          <p>1865–1960</p>
+        </div>
+      </div>
+      <div class="branch">
+        <div class="node">
+          <img src="https://via.placeholder.com/200x160?text=Etta+M+Jones" alt="Etta M Jones">
+          <h3>Etta M. Jones</h3>
+          <p>1893–1946</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Generation 3 -->
+    <div class="children">
+      <div class="branch">
+        <div class="node">
+          <img src="https://via.placeholder.com/200x160?text=Euel+T+White" alt="Euel T White">
+          <h3>Euel T. White</h3>
+          <p>1918–2012</p>
+        </div>
+      </div>
+      <div class="branch">
+        <div class="node">
+          <img src="https://via.placeholder.com/200x160?text=Cordell+Gramling" alt="Cordell Emma Gramling">
+          <h3>Cordell E. Gramling</h3>
+          <p>1920–1998</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Generation 4 -->
+    <div class="children">
+      <div class="branch">
+        <div class="node">
+          <img src="https://via.placeholder.com/200x160?text=Georgetta+White" alt="Georgetta White">
+          <h3>Georgetta White</h3>
+          <p>1951–2021</p>
+        </div>
+      </div>
+      <div class="branch">
+        <div class="node">
+          <img src="https://via.placeholder.com/200x160?text=Mike+Brungardt" alt="Mike Brungardt">
+          <h3>Mike Brungardt</h3>
+          <p>1950–2021</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

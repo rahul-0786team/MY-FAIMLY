@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dark Blog Slider</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #121212;
+      color: #f0f0f0;
+      overflow-x: hidden;
+    }
+
+    header {
+      text-align: center;
+      padding: 2rem 1rem 1rem;
+      background-color: #1e1e1e;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      color: #00ffe7;
+    }
+
+    /* Navigation Bar */
+    .nav-bar {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      background: #1a1a1a;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.05);
+      margin: 20px auto;
+      max-width: 600px;
+    }
+
+    .nav-bar a {
+      text-decoration: none;
+      color: #ccc;
+      padding: 10px 20px;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      font-weight: bold;
+    }
+
+    .nav-bar a:hover {
+      background: linear-gradient(to right, #00ffe7, #00c6ff);
+      color: black;
+      transform: scale(1.05);
+    }
+
+    .slider-container {
+      display: flex;
+      overflow: hidden;
+      white-space: nowrap;
+      animation: slide 20s linear infinite;
+      padding: 2rem 0;
+    }
+
+    .slide {
+      display: inline-block;
+      min-width: 300px;
+      margin: 0 1rem;
+      background-color: #222;
+      border-radius: 10px;
+      padding: 1rem;
+      transition: transform 0.3s ease;
+    }
+
+    .slide:hover {
+      transform: scale(1.05);
+      background-color: #333;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-100%); }
+    }
+
+    .content {
+      padding: 2rem;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .content h2 {
+      color: #00ffe7;
+    }
+
+    .content p {
+      line-height: 1.6;
+    }
+
+    /* Stylish Back Button */
+    .back-button {
+      display: block;
+      margin: 50px auto;
+      padding: 14px 40px;
+      background: radial-gradient(circle at top left, #00ffe7, #0072ff);
+      color: #121212;
+      font-weight: bold;
+      border: none;
+      border-radius: 50px;
+      text-align: center;
+      text-decoration: none;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+      transition: all 0.3s ease;
+      font-size: 1rem;
+    }
+
+    .back-button:hover {
+      transform: scale(1.1);
+      background: radial-gradient(circle at bottom right, #0072ff, #00ffe7);
+      color: white;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background-color: #1e1e1e;
+      color: #888;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+
+      .nav-bar {
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .back-button {
+        padding: 12px 30px;
+        font-size: 0.9rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My Dark Blog</h1>
+  </header>
+
+  <nav class="nav-bar">
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Celebration</a>
+    <a href="#">Event</a>
+  </nav>
+
+  <div class="slider-container">
+    <div class="slide">🌟 Tip #1: Use Enigma AI for smarter workflows.</div>
+    <div class="slide">🚀 Tip #2: Customize your extensions easily.</div>
+    <div class="slide">👥 Tip #3: Collaborate with your team in real-time.</div>
+    <div class="slide">🔐 Tip #4: Secure cloud sync with Pro plan.</div>
+    <div class="slide">🎨 Tip #5: Personalize with custom themes.</div>
+  </div>
+
+  <div class="content">
+    <h2>Welcome to the Blog</h2>
+    <p>
+      This blog is designed to showcase how you can build a sleek, dark-themed page with sliding tips and hover effects using just HTML and CSS. Whether you're using Enigma's Free, Pro, or Team plan, there's something here for everyone.
+    </p>
+    <p>
+      Scroll down to explore more features, tips, and insights into building modern web interfaces with minimal code.
+    </p>
+  </div>
+
+  <a href="welcome.html" class="back-button">⬅️ Back to Welcome Page</a>
+
+  <footer>
+    &copy; 2025 My Dark Blog. All rights reserved.
+  </footer>
+</body>
